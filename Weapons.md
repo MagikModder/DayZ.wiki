@@ -1,5 +1,6 @@
 # Guns:
 
+Please keep in mind that there will be more guns added over time, also keep in mind any head shot or critical will be an automatic bleeding.
 ==================
 
 # Glock 17:
