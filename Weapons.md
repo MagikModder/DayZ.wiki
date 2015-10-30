@@ -18,11 +18,11 @@ Rounds: 17
 
 # Nail Gun:
 
-Base Damage: 
+Base Damage: 3
 
-Base Headshot: 
+Base Headshot: 14
 
-Distance:  Blocks
+Distance: 35 Blocks
 
 Rounds: 40
 
